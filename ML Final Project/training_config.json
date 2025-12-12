@@ -1,0 +1,18 @@
+{
+  "crop_size": 512,
+  "batch_size": 8,
+  "model_type": "optimized",
+  "encoder_rgb": "efficientnet-b4",
+  "encoder_forensic": "efficientnet-b0",
+  "dice_weight": 0.5,
+  "bce_weight": 0.3,
+  "focal_weight": 0.2,
+  "pos_weight": 5.0,
+  "learning_rate": 0.0001,
+  "weight_decay": 1e-05,
+  "T_0": 10,
+  "T_mult": 2,
+  "num_epochs": 30,
+  "patience": 10,
+  "save_dir": "/content/models"
+}

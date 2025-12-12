@@ -1,0 +1,28 @@
+{
+  "data_dir": "/content/data",
+  "paths": {
+    "train_authentic": "/content/data/train_images/authentic",
+    "train_forged": "/content/data/train_images/forged",
+    "train_masks": "/content/data/train_masks",
+    "supplemental_images": "/content/data/supplemental_images",
+    "supplemental_masks": "/content/data/supplemental_masks",
+    "test_images": "/content/data/test_images"
+  },
+  "total_images": 5176,
+  "forged_images": 2799,
+  "authentic_images": 2377,
+  "train_size": 4658,
+  "val_size": 518,
+  "crop_size": 512,
+  "batch_size": 8,
+  "image_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "image_std": [
+    0.229,
+    0.224,
+    0.225
+  ]
+}
